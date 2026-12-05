@@ -90,6 +90,18 @@
   licenses:
     - GPL-3.0-or-later
     - MIT
+- repo: nix_stable_26_11
+  srcname: chsrc
+  visiblename: chsrc
+  version: 0.2.7
+  origversion: null
+  status: newest
+  summary: Change Source everywhere for every software
+  maintainers:
+    - fallback-mnt-nix@repology
+  licenses:
+    - GPL-3.0-or-later
+    - MIT
 - repo: nix_unstable
   srcname: chsrc
   visiblename: chsrc
