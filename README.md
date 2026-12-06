@@ -38,22 +38,22 @@ Total: **10,847** lines of code across **113** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,926 · **Forks**: 287 · **Open issues**: 211 · **Contributors**: 36
+- **Stars**: 6,927 · **Forks**: 287 · **Open issues**: 212 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 148 · **Open PRs**: 6 · **Closed issues**: 183 · **Open issues**: 28 · **Commits**: 2122
+- **Releases**: 13 · **Merged PRs**: 148 · **Open PRs**: 6 · **Closed issues**: 183 · **Open issues**: 29 · **Commits**: 2122
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 13 | 2 | 1 | 3 | 0 |
-| last60d | 2026-10-06 | 0 | 15 | 4 | 7 | 9 | 3 |
-| 90d | 2026-09-06 | 0 | 15 | 5 | 7 | 9 | 6 |
-| last180d | 2026-06-08 | 2 | 32 | 6 | 14 | 15 | 137 |
-| 360d | 2025-12-10 | 4 | 47 | 6 | 28 | 16 | 228 |
-| last720d | 2024-12-15 | 8 | 106 | 6 | 101 | 24 | 1076 |
+| 30d | 2026-11-06 | 0 | 13 | 2 | 1 | 4 | 0 |
+| last60d | 2026-10-07 | 0 | 15 | 4 | 6 | 10 | 3 |
+| 90d | 2026-09-07 | 0 | 15 | 5 | 7 | 10 | 6 |
+| last180d | 2026-06-09 | 2 | 32 | 6 | 14 | 16 | 137 |
+| 360d | 2025-12-11 | 4 | 47 | 6 | 28 | 17 | 228 |
+| last720d | 2024-12-16 | 8 | 106 | 6 | 101 | 25 | 1076 |
 
 ## Release assets
 
@@ -72,15 +72,6 @@ Total: **10,847** lines of code across **113** files in the top 5 languages.
 | [chsrc_0.2.7-1_amd64.deb](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc_0.2.7-1_amd64.deb) | 82.3 KiB | `runtime/deb/amd64` |
 | [chsrc_latest-1_amd64.deb](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc_latest-1_amd64.deb) | 82.3 KiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/chsrc). **6** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.2.7` | ✅ latest |
-| Nix unstable | `0.2.7` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for chsrc lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `chsrc` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +81,4 @@ Install metadata for chsrc lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T07:56:13Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T07:44:42Z._
