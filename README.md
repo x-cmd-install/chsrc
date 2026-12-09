@@ -14,12 +14,12 @@ x install chsrc
 
 ## Code insight
 
-Total: **13,883** lines of code across **121** files in the top 5 languages.
+Total: **14,079** lines of code across **122** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 10,622 | 2,297 | 2,477 | 93 |
-| CHeader | 2,200 | 931 | 498 | 18 |
+| C | 10,817 | 2,327 | 2,498 | 94 |
+| CHeader | 2,201 | 931 | 498 | 18 |
 | Sh | 518 | 128 | 113 | 5 |
 | PowerShell | 186 | 64 | 49 | 3 |
 | Makefile | 176 | 80 | 87 | 2 |
@@ -38,22 +38,22 @@ Total: **13,883** lines of code across **121** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,929 · **Forks**: 290 · **Open issues**: 213 · **Contributors**: 37
+- **Stars**: 6,930 · **Forks**: 290 · **Open issues**: 213 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 150 · **Open PRs**: 4 · **Closed issues**: 185 · **Open issues**: 28 · **Commits**: 2231
+- **Releases**: 13 · **Merged PRs**: 150 · **Open PRs**: 4 · **Closed issues**: 185 · **Open issues**: 28 · **Commits**: 2241
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 14 | 0 | 2 | 4 | 79 |
-| last60d | 2026-10-09 | 0 | 17 | 2 | 6 | 10 | 112 |
-| 90d | 2026-09-09 | 0 | 17 | 2 | 8 | 10 | 112 |
-| last180d | 2026-06-11 | 2 | 34 | 4 | 16 | 15 | 245 |
-| 360d | 2025-12-13 | 4 | 49 | 4 | 30 | 16 | 334 |
-| last720d | 2024-12-18 | 8 | 105 | 4 | 101 | 24 | 1183 |
+| 30d | 2026-11-09 | 0 | 14 | 0 | 2 | 4 | 89 |
+| last60d | 2026-10-10 | 0 | 17 | 2 | 6 | 9 | 122 |
+| 90d | 2026-09-10 | 0 | 17 | 2 | 8 | 10 | 122 |
+| last180d | 2026-06-12 | 2 | 34 | 4 | 16 | 15 | 255 |
+| 360d | 2025-12-14 | 4 | 49 | 4 | 30 | 16 | 344 |
+| last720d | 2024-12-19 | 8 | 105 | 4 | 101 | 24 | 1162 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for chsrc lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:59:45Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:36:57Z._
