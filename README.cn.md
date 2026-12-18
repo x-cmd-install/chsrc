@@ -32,45 +32,45 @@ x install chsrc
 
 ## 发布
 
-- **最新版本**: `v0.2.7` (2026-08-22)
-- **最近提交**: 2026-12-09
+- **最新版本**: `v0.2.8` (2026-12-17)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 12 个
 
 ## 流行度
 
-- **Star**: 6,932 · **Fork**: 290 · **开放 issue**: 212 · **贡献者**: 36
+- **Star**: 6,934 · **Fork**: 290 · **开放 issue**: 212 · **贡献者**: 36
 
 ## 累计统计
 
-- **发布数**: 13 · **已合并 PR**: 149 · **开放 PR**: 3 · **已关闭 issue**: 184 · **开放 issue**: 28 · **提交数**: 2256
+- **发布数**: 14 · **已合并 PR**: 149 · **开放 PR**: 3 · **已关闭 issue**: 184 · **开放 issue**: 28 · **提交数**: 2257
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-17 | 0 | 3 | 1 | 2 | 4 | 93 |
-| last60d | 2026-10-18 | 0 | 17 | 2 | 5 | 9 | 137 |
-| 90d | 2026-09-18 | 0 | 17 | 2 | 8 | 10 | 137 |
-| last180d | 2026-06-20 | 2 | 32 | 3 | 14 | 15 | 262 |
-| 360d | 2025-12-22 | 4 | 45 | 3 | 30 | 16 | 351 |
-| last720d | 2024-12-27 | 8 | 102 | 3 | 99 | 24 | 1169 |
+| 30d | 2026-11-18 | 1 | 2 | 1 | 2 | 4 | 94 |
+| last60d | 2026-10-19 | 1 | 17 | 2 | 5 | 9 | 138 |
+| 90d | 2026-09-19 | 1 | 17 | 2 | 8 | 10 | 138 |
+| last180d | 2026-06-21 | 3 | 32 | 3 | 14 | 15 | 263 |
+| 360d | 2025-12-23 | 5 | 45 | 3 | 30 | 16 | 352 |
+| last720d | 2024-12-28 | 9 | 102 | 3 | 99 | 24 | 1163 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [chsrc-aarch64-linux](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-aarch64-linux) | 1.0 MiB | `native/linux/arm64` |
-| [chsrc-aarch64-macos](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-aarch64-macos) | 293.0 KiB | `native/darwin/arm64` |
-| [chsrc-arm64-android](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-arm64-android) | 285.6 KiB | `other` |
-| [chsrc-arm64-windows.exe](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-arm64-windows.exe) | 382.0 KiB | `native/win/arm64` |
-| [chsrc-armv7-linux](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-armv7-linux) | 741.9 KiB | `native/linux/arm` |
-| [chsrc-riscv64-linux](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-riscv64-linux) | 893.8 KiB | `native/linux/riscv64` |
-| [chsrc-x64-linux](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-x64-linux) | 1.2 MiB | `other` |
-| [chsrc-x64-macos](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-x64-macos) | 268.9 KiB | `native/darwin/x64` |
-| [chsrc-x64-windows.exe](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-x64-windows.exe) | 442.2 KiB | `native/win/x64` |
-| [chsrc-x86-windows.exe](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc-x86-windows.exe) | 769.4 KiB | `native/win/x64` |
-| [chsrc_0.2.7-1_amd64.deb](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc_0.2.7-1_amd64.deb) | 82.3 KiB | `runtime/deb/amd64` |
-| [chsrc_latest-1_amd64.deb](https://github.com/RubyMetric/chsrc/releases/download/v0.2.7/chsrc_latest-1_amd64.deb) | 82.3 KiB | `runtime/deb/amd64` |
+| [chsrc-aarch64-linux](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-aarch64-linux) | 1.1 MiB | `native/linux/arm64` |
+| [chsrc-aarch64-macos](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-aarch64-macos) | 312.0 KiB | `native/darwin/arm64` |
+| [chsrc-arm64-android](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-arm64-android) | 312.5 KiB | `other` |
+| [chsrc-arm64-windows.exe](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-arm64-windows.exe) | 338.5 KiB | `native/win/arm64` |
+| [chsrc-armv7-linux](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-armv7-linux) | 745.5 KiB | `native/linux/arm` |
+| [chsrc-riscv64-linux](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-riscv64-linux) | 914.7 KiB | `native/linux/riscv64` |
+| [chsrc-x64-linux](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x64-linux) | 1.2 MiB | `other` |
+| [chsrc-x64-macos](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x64-macos) | 289.4 KiB | `native/darwin/x64` |
+| [chsrc-x64-windows.exe](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x64-windows.exe) | 387.6 KiB | `native/win/x64` |
+| [chsrc-x86-windows.exe](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x86-windows.exe) | 481.5 KiB | `native/win/x64` |
+| [chsrc_0.2.8-1_amd64.deb](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc_0.2.8-1_amd64.deb) | 90.2 KiB | `runtime/deb/amd64` |
+| [chsrc_latest-1_amd64.deb](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc_latest-1_amd64.deb) | 90.2 KiB | `runtime/deb/amd64` |
 
 ## 改进这些数据
 
@@ -81,4 +81,4 @@ chsrc 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261217.yml` · 2026-12-17T07:30:56Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T05:30:09Z._
