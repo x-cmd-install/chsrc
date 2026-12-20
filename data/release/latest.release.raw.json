@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1122408,
       "digest": "sha256:3981f6235932341b0391cbd657da33827766547ce6f9db90736b465c8b20ddcf",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-17T10:41:59Z",
       "updated_at": "2026-12-17T10:42:02Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-aarch64-linux"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 319440,
       "digest": "sha256:bba94baa6757faa400deefa02d9000923bc3aee6ae6db67fe4e6d6fcd7667dab",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-17T10:42:02Z",
       "updated_at": "2026-12-17T10:42:03Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-aarch64-macos"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 346624,
       "digest": "sha256:fbb88ee3676c70d7c099d9824065387939064c15c503393f2482278576e27965",
-      "download_count": 61,
+      "download_count": 91,
       "created_at": "2026-12-17T10:42:04Z",
       "updated_at": "2026-12-17T10:42:06Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-arm64-windows.exe"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 936608,
       "digest": "sha256:05a80013d597954e5a17c2b1f3ebacb2a612545414dabee53333ee03717513b3",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-12-17T10:42:07Z",
       "updated_at": "2026-12-17T10:42:09Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-riscv64-linux"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1224216,
       "digest": "sha256:de7b921b61685fbfb223b016cc40e71a6e1d90ba7adeabe63204fef3210da7a7",
-      "download_count": 34,
+      "download_count": 43,
       "created_at": "2026-12-17T10:42:09Z",
       "updated_at": "2026-12-17T10:42:11Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x64-linux"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 296368,
       "digest": "sha256:724d4c2e811330db30d28a330307763603c1b6e07102726d1617b4005dd12aad",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-17T10:42:11Z",
       "updated_at": "2026-12-17T10:42:12Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x64-macos"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 396915,
       "digest": "sha256:cac8478ede97a3b6c2baef35f23ee9b54222758d6bfc6ed60a23ab6391396930",
-      "download_count": 249,
+      "download_count": 330,
       "created_at": "2026-12-17T10:42:12Z",
       "updated_at": "2026-12-17T10:42:13Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x64-windows.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 493009,
       "digest": "sha256:6ac6729479979f5763e49d6437f2c4ce48b1ec92ab0af8db5167d01e17f88059",
-      "download_count": 47,
+      "download_count": 55,
       "created_at": "2026-12-17T10:42:13Z",
       "updated_at": "2026-12-17T10:42:15Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x86-windows.exe"
