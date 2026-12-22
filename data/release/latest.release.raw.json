@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 346624,
       "digest": "sha256:fbb88ee3676c70d7c099d9824065387939064c15c503393f2482278576e27965",
-      "download_count": 123,
+      "download_count": 149,
       "created_at": "2026-12-17T10:42:04Z",
       "updated_at": "2026-12-17T10:42:06Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-arm64-windows.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 1224216,
       "digest": "sha256:de7b921b61685fbfb223b016cc40e71a6e1d90ba7adeabe63204fef3210da7a7",
-      "download_count": 54,
+      "download_count": 58,
       "created_at": "2026-12-17T10:42:09Z",
       "updated_at": "2026-12-17T10:42:11Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x64-linux"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 296368,
       "digest": "sha256:724d4c2e811330db30d28a330307763603c1b6e07102726d1617b4005dd12aad",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-12-17T10:42:11Z",
       "updated_at": "2026-12-17T10:42:12Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x64-macos"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 396915,
       "digest": "sha256:cac8478ede97a3b6c2baef35f23ee9b54222758d6bfc6ed60a23ab6391396930",
-      "download_count": 429,
+      "download_count": 509,
       "created_at": "2026-12-17T10:42:12Z",
       "updated_at": "2026-12-17T10:42:13Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x64-windows.exe"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 493009,
       "digest": "sha256:6ac6729479979f5763e49d6437f2c4ce48b1ec92ab0af8db5167d01e17f88059",
-      "download_count": 62,
+      "download_count": 68,
       "created_at": "2026-12-17T10:42:13Z",
       "updated_at": "2026-12-17T10:42:15Z",
       "browser_download_url": "https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc-x86-windows.exe"
