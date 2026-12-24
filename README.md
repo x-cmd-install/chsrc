@@ -38,7 +38,7 @@ Total: **14,147** lines of code across **122** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,945 · **Forks**: 290 · **Open issues**: 214 · **Contributors**: 36
+- **Stars**: 6,946 · **Forks**: 290 · **Open issues**: 214 · **Contributors**: 36
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **14,147** lines of code across **122** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 2 | 2 | 2 | 6 | 94 |
-| last60d | 2026-10-24 | 1 | 17 | 3 | 8 | 7 | 134 |
-| 90d | 2026-09-24 | 1 | 17 | 3 | 11 | 9 | 138 |
-| last180d | 2026-06-26 | 3 | 31 | 4 | 21 | 10 | 262 |
-| 360d | 2025-12-28 | 5 | 44 | 4 | 36 | 11 | 335 |
-| last720d | 2025-01-02 | 9 | 102 | 4 | 106 | 18 | 1163 |
+| 30d | 2026-11-24 | 1 | 2 | 2 | 2 | 6 | 94 |
+| last60d | 2026-10-25 | 1 | 17 | 3 | 8 | 7 | 134 |
+| 90d | 2026-09-25 | 1 | 17 | 3 | 11 | 9 | 138 |
+| last180d | 2026-06-27 | 3 | 31 | 4 | 21 | 10 | 262 |
+| 360d | 2025-12-29 | 5 | 43 | 4 | 35 | 11 | 335 |
+| last720d | 2025-01-03 | 9 | 102 | 4 | 106 | 18 | 1163 |
 
 ## Release assets
 
@@ -72,15 +72,6 @@ Total: **14,147** lines of code across **122** files in the top 5 languages.
 | [chsrc_0.2.8-1_amd64.deb](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc_0.2.8-1_amd64.deb) | 90.2 KiB | `runtime/deb/amd64` |
 | [chsrc_latest-1_amd64.deb](https://github.com/RubyMetric/chsrc/releases/download/v0.2.8/chsrc_latest-1_amd64.deb) | 90.2 KiB | `runtime/deb/amd64` |
 
-## Distribution status
-
-Reported by **11** distros on [repology.org](https://repology.org/project/chsrc). **4** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.2.8` | ✅ latest |
-| Nix unstable | `0.2.7` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for chsrc lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `chsrc` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -90,4 +81,4 @@ Install metadata for chsrc lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:12:50Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:14:58Z._
