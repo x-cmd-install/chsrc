@@ -38,22 +38,22 @@ Total: **14,147** lines of code across **122** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,946 · **Forks**: 290 · **Open issues**: 214 · **Contributors**: 36
+- **Stars**: 6,950 · **Forks**: 291 · **Open issues**: 216 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 149 · **Open PRs**: 4 · **Closed issues**: 192 · **Open issues**: 22 · **Commits**: 2257
+- **Releases**: 14 · **Merged PRs**: 150 · **Open PRs**: 4 · **Closed issues**: 194 · **Open issues**: 22 · **Commits**: 2257
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 2 | 2 | 2 | 6 | 94 |
-| last60d | 2026-10-25 | 1 | 17 | 3 | 8 | 7 | 134 |
-| 90d | 2026-09-25 | 1 | 17 | 3 | 11 | 9 | 138 |
-| last180d | 2026-06-27 | 3 | 31 | 4 | 21 | 10 | 262 |
-| 360d | 2025-12-29 | 5 | 43 | 4 | 35 | 11 | 335 |
-| last720d | 2025-01-03 | 9 | 102 | 4 | 106 | 18 | 1163 |
+| 30d | 2026-11-25 | 1 | 3 | 2 | 4 | 6 | 94 |
+| last60d | 2026-10-26 | 1 | 18 | 3 | 10 | 7 | 134 |
+| 90d | 2026-09-26 | 1 | 18 | 3 | 13 | 9 | 138 |
+| last180d | 2026-06-28 | 3 | 32 | 4 | 23 | 10 | 262 |
+| 360d | 2025-12-30 | 5 | 44 | 4 | 37 | 11 | 335 |
+| last720d | 2025-01-04 | 9 | 103 | 4 | 108 | 18 | 1162 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for chsrc lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:14:58Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:13:58Z._
