@@ -14,12 +14,12 @@ x install chsrc
 
 ## Code insight
 
-Total: **14,147** lines of code across **122** files in the top 5 languages.
+Total: **14,219** lines of code across **122** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 10,878 | 2,357 | 2,516 | 94 |
-| CHeader | 2,208 | 933 | 497 | 18 |
+| C | 10,835 | 2,357 | 2,516 | 94 |
+| CHeader | 2,320 | 951 | 513 | 18 |
 | Sh | 518 | 128 | 113 | 5 |
 | PowerShell | 186 | 64 | 49 | 3 |
 | Makefile | 176 | 80 | 87 | 2 |
@@ -33,27 +33,27 @@ Total: **14,147** lines of code across **122** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.2.8` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-30
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 6,951 · **Forks**: 291 · **Open issues**: 216 · **Contributors**: 36
+- **Stars**: 6,948 · **Forks**: 291 · **Open issues**: 217 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 150 · **Open PRs**: 4 · **Closed issues**: 194 · **Open issues**: 22 · **Commits**: 2257
+- **Releases**: 14 · **Merged PRs**: 151 · **Open PRs**: 3 · **Closed issues**: 194 · **Open issues**: 23 · **Commits**: 2268
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 1 | 2 | 2 | 4 | 6 | 54 |
-| last60d | 2026-10-31 | 1 | 17 | 2 | 6 | 6 | 122 |
-| 90d | 2026-10-01 | 1 | 18 | 3 | 13 | 9 | 138 |
-| last180d | 2026-07-03 | 3 | 32 | 4 | 23 | 10 | 261 |
-| 360d | 2026-01-04 | 4 | 44 | 4 | 36 | 11 | 331 |
-| last720d | 2025-01-09 | 9 | 102 | 4 | 106 | 18 | 1160 |
+| 30d | 2026-12-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 3 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 9 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for chsrc lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:39:05Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:34:53Z._
